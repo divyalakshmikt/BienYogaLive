@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> International Yoga Day Special</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Arial, sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        background:
+          linear-gradient(180deg,
+            #ffffff,
+            #eafafa);
+        overflow-x: hidden;
+      }
+
+      /* MAIN WRAPPER */
+      .wrapper {
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 30px;
+      }
+
+      /* CARD */
+      .container {
+        width: 100%;
+        max-width: 520px;
+        background: white;
+        border-radius: 25px;
+        padding: 35px;
+        position: relative;
+        overflow: hidden;
+        box-shadow:
+          0 20px 45px rgba(0, 0, 0, .12);
+      }
+      /* TITLE */
+      .title {
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      .title h3 {
+        color: #1489c8;
+        font-size: 34px;
+      }
+
+      .title h1 {
+        color: #003e4c;
+        font-size: 60px;
+        letter-spacing: 1px;
+        margin-top: 8px;
+      }
+
+      /* BADGES */
+      .badges {
+        margin: 25px auto;
+      }
+
+      .badge {
+        background: white;
+        /* border:1px solid #63d1ba;
+            border-radius:30px; */
+        padding: 12px;
+        margin-bottom: 12px;
+        color: black;
+        font-size: 19px;
+        text-align: center;
+      }
+
+/* JOIN SECTION */
+
+
+.join-section{
+  text-align:center;
+  margin:30px 0;
+  padding:25px;
+  background:white;
+  border-radius:20px;
+}
+.join-section h2{
+  color:#064b59;
+  font-size:30px;
+  margin-bottom:20px;
+}
+.join-btn{
+  width:180px;
+  height:55px;
+  border:none;
+  border-radius:30px;
+  background:#20b56b;
+  color:white;
+  font-size:20px;
+  font-weight:700;
+  cursor:pointer;
+}
+.join-btn:hover{
+  transform:scale(1.05);
+}
+
+      /* IMAGE */
+      .hero {
+        width: 100%;
+        text-align: center;
+      }
+
+      .hero img {
+        /* width:100%; */
+        height: auto;
+        border-radius: 18px;
+        display: block;
+        width: 45%;
+      }
+
+      /* TRAINER */
+      .trainer {
+        text-align: center;
+        margin-top: -15px;
+        position: relative;
+      }
+
+      .trainer h2 {
+        color: #064b59;
+        font-size: 32px;
+        margin-top: 8px;
+      }
+
+      .trainer p {
+        color: #1685bd;
+        font-size: 16px;
+        margin-top: 10px;
+      }
+
+      /* FORM */
+      .form {
+        margin-top: 30px;
+      }
+
+      input {
+        width: 100%;
+        height: 60px;
+        border-radius: 14px;
+        border: 1px solid #667c95;
+        padding: 18px;
+        font-size: 17px;
+        outline: none;
+        margin-bottom: 15px;
+      }
+
+      .phone {
+        display: flex;
+        gap: 12px;
+      }
+
+      .country {
+        width: 110px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #667c95;
+        border-radius: 14px;
+        background: white;
+        font-size: 16px;
+      }
+
+      .phone input {
+        flex: 1;
+      }
+
+      /* BUTTON */
+      button {
+        width: 100%;
+        height: 62px;
+        border: none;
+        border-radius: 40px;
+        background:
+          linear-gradient(90deg,
+            #56c5b9,
+            #129de9);
+        color: white;
+        font-size: 19px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: .3s;
+      }
+
+      button:hover {
+        transform: scale(1.03);
+      }
+
+      /* FOOTER */
+      .attended {
+        text-align: center;
+        margin-top: 20px;
+        color: black;
+        font-weight: bold;
+        font-size: 16px;
+      }
+
+      .icons {
+        display: flex;
+        justify-content: space-around;
+        font-size: 38px;
+        margin-top: 35px;
+      }
+
+      /* DECORATION */
+      .circle {
+        position: absolute;
+        background: #c8f5ee;
+        opacity: .45;
+        border-radius: 50%;
+      }
+
+      .c1 {
+        width: 180px;
+        height: 180px;
+        left: -90px;
+        top: 300px;
+      }
+
+      .c2 {
+        width: 220px;
+        height: 220px;
+        right: -120px;
+        top: 100px;
+      }
+
+      /* =====================
+              TABLET
+        ===================== */
+      @media(max-width:900px) {
+        .wrapper {
+          padding: 20px;
+        }
+
+        .container {
+          max-width: 500px;
+        }
+
+        .title h1 {
+          font-size: 52px;
+        }
+      }
+
+      /* =====================
+              MOBILE
+        ===================== */
+      @media(max-width:600px) {
+        .wrapper {
+          padding: 0;
+          align-items: flex-start;
+        }
+
+        .container {
+          min-height: 100vh;
+          border-radius: 0;
+          padding: 20px 16px;
+          box-shadow: none;
+        }
+
+        .title {
+          margin-top: 20px;
+        }
+
+        .title h3 {
+          font-size: 25px;
+        }
+
+        .title h1 {
+          font-size: 38px;
+        }
+
+        .badge {
+          font-size: 17px;
+          padding: 10px;
+        }
+
+        .trainer h2 {
+          font-size: 25px;
+        }
+
+        .trainer p {
+          font-size: 13px;
+        }
+
+        input {
+          height: 55px;
+          font-size: 15px;
+        }
+
+        button {
+          height: 56px;
+          font-size: 16px;
+        }
+
+        .icons {
+          font-size: 30px;
+        }
+      }
+
+      /* SMALL MOBILE */
+      @media(max-width:360px) {
+        .phone {
+          flex-direction: column;
+        }
+
+        .country {
+          width: 100%;
+        }
+
+        .title h1 {
+          font-size: 29px;
+        }
+
+        .hero img {
+          border-radius: 10px;
+        }
+      }
+
+      .features {
+        text-align: center;
+        margin-top: 25px;
+      }
+
+      .features h5 {
+        text-align: center;
+        font-size: 24px;
+        color: #064b59;
+        margin-bottom: 20px;
+      }
+
+      .feature-section {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        flex-wrap: nowrap;
+      }
+
+      .feature-card {
+        flex: 1;
+        text-align: center;
+      }
+
+      .feature-card img {
+        width: 60% !important;
+        height: auto;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-top: 10px;
+      }
+
+      .info-section {
+        margin-top: 30px;
+        text-align: center;
+      }
+
+      .info-section>h3 {
+        color: #064b59;
+        font-size: 24px;
+        margin-bottom: 20px;
+      }
+
+      .info-row {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+      }
+
+      .info-image,
+      .info-content {
+        flex: 1;
+      }
+
+      .info-image img {
+        width: 100% !important;
+        border-radius: 15px;
+      }
+
+      .info-content {
+        text-align: left;
+      }
+
+      @media(max-width:600px) {
+        .feature-section {
+          gap: 8px;
+        }
+
+        .feature-card h3 {
+          font-size: 13px;
+        }
+
+        .feature-card img {
+          width: 50px !important;
+          height: 50px;
+        }
+
+        .info-row {
+          flex-direction: column;
+        }
+
+        .info-content {
+          text-align: center;
+        }
+        .join-section h2{
+            font-size:22px;
+        }
+      }
+    
+
+      /* =====================
+         EXTRA RESPONSIVE FIXES
+         (No design changes)
+      ===================== */
+      img { max-width:100%; }
+
+      @media(max-width:1024px){
+        .container{max-width:650px;padding:30px;}
+        .title h1{font-size:48px;}
+        .trainer img{width:65% !important;}
+        .info-row{gap:20px;}
+      }
+
+      @media(max-width:768px){
+        .wrapper{padding:15px;}
+        .container{max-width:100%;padding:25px 18px;}
+        .title h5{font-size:18px;}
+        .title h1{font-size:40px;}
+        .badge{font-size:19px;}
+        .trainer img{width:80% !important;}
+        .trainer h2{font-size:24px;}
+        .feature-section{display:flex;flex-direction:column;gap:20px;}
+        .feature-card{width:100%;}
+        .feature-card h5{font-size:17px !important;}
+        .feature-card img{width:80px !important;height:80px;}
+        .info-row{flex-direction:column;}
+        .info-image img{width:70% !important;margin:auto;display:block;}
+        .info-content{text-align:center;}
+      }
+
+      @media(max-width:480px){
+        .wrapper{padding:0;}
+        .container{border-radius:0;padding:20px 14px;}
+        .title h1{font-size:32px;}
+        .title h5{font-size:16px;}
+        .badge{font-size:15px;}
+        .trainer img{width:85% !important;}
+        .trainer h2{font-size:20px;}
+        .trainer img[alt="logo"]{width:45% !important;}
+        .phone{flex-direction:column;}
+        .country{width:100%;}
+        input,button,.country{height:52px;}
+        .attended{font-size:13px;}
+        .features h5,.info-section>h3{font-size:20px;}
+        .feature-card h5{font-size:17px !important;}
+        .info-content h2{font-size:22px;}
+        .info-content p{font-size:14px;}
+      }
+
+      @media(max-width:320px){
+        .title h1{font-size:27px;}
+        .badge{padding:8px;}
+        .trainer h2{font-size:18px;}
+        button{font-size:14px;}
+      }
+
+    /* TOASTR FIX */
+      @import url("https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css");
+      #toast-container > .toast {
+        opacity: 1 !important;
+        top: 20px !important;
+        right: 20px !important;
+      }
+      @media(max-width:600px){
+        .phone{flex-direction:row !important; align-items:center;}
+        .country{width:90px !important; flex-shrink:0; height: 53px; margin-top: -13px;}
+      }
+    
+.free-yoga-title{
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:40px;
+ width:100%;
+}
+.free-yoga-title img{
+ width:15%;
+ height:auto;
+ object-fit:contain;
+ /* border-radius:50%; */
+}
+.free-yoga-title h1{
+ margin:0;
+ white-space:nowrap;
+}
+@media(max-width:600px){
+ .free-yoga-title{gap:30px;}
+ .free-yoga-title img{width:15%;height:auto;}
+ .free-yoga-title h1{font-size:32px!important;}
+}
+@media(max-width:360px){
+ .free-yoga-title img{width:15%;height:auto;}
+ .free-yoga-title h1{font-size:25px!important;}
+}
+</style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="container">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+        <div class="title">
+          <h5>International Yoga Day Special</h5>
+          <br>
+          <p><b>Online Live</b></p>
+          <div class="free-yoga-title">
+            <img src="https://health-techdata.s3.ap-south-1.amazonaws.com/1781692153029.png" alt="left-logo">
+            <h1>Free Yoga</h1>
+            <img src="https://health-techdata.s3.ap-south-1.amazonaws.com/1781764528096.png" alt="right-logo">
+
+          </div>
+        </div>
+        <div class="badges">
+          <div class="badge"> 📅 Date - 21st June | Batches -7 AM & 6 PM </div>
+          <div class="badge"> പരിചയ സമ്പന്നൻ ആയ പരിശീലകനോടൊപ്പം </div>
+        </div>
+        <div class="trainer">
+          <img src="https://health-techdata.s3.ap-south-1.amazonaws.com/1781701575736.png" alt="yoga" style="width: 45%;">
+        </div>
+        <div class="trainer" id="trainer1">
+          <h2 style="margin-top: 20px;"> ✨യോഗ,പ്രാണായാമം,ധ്യാനം✨ </h2>
+        </div>
+        <div class="form" id="registrationForm">
+          <input type="text" id="name" placeholder="Enter Your Name" required>
+          <div class="phone">
+            <div class="country"> 🇮🇳 +91 </div>
+            <input type="tel" id="phone_no" maxlength="10" placeholder="WhatsApp Number" required>
+          </div>
+          <button onclick="submitForm()"> Click to Join Free Challenge → </button>
+        </div>
+        <div class="attended"> ശരീരത്തിന്റെയും മനസ്സിന്റെയും സൗഖ്യത്തിനായി ഏവർക്കും പങ്കെടുക്കാം. </div>
+        <br>
+        <br>
+        <div class="features">
+          <h5> Yoga for Healthy Ageing</h5>
+          <div class="feature-section">
+            <div class="feature-card">
+              <h5 style="font-size: 14px;">Healthy Body </h5>
+              <img src="https://health-techdata.s3.ap-south-1.amazonaws.com/1781701538836.png" alt="healthy-body" style="width: 10%;">
+            </div>
+            <div class="feature-card">
+              <h5 style="font-size: 14px;">Stress-free Mind</h5>
+              <img src="https://health-techdata.s3.ap-south-1.amazonaws.com/1781701512095.png" alt="free-mind" style="width: 10%;">
+            </div>
+            <div class="feature-card">
+              <h5 style="font-size: 14px;">Balanced Emotion</h5>
+              <img src="https://health-techdata.s3.ap-south-1.amazonaws.com/1781701438285.png" alt="balance-emotion" style="width: 10%;">
+            </div>
+          </div>
+        </div>
+        <br>
+        <div class="info-section">
+          <h3>നിങ്ങളുടെ പരിശീലകനെ അറിയാം</h3>
+          <div class="info-row">
+            <div class="info-image">
+              <img src="https://health-techdata.s3.ap-south-1.amazonaws.com/1781701621586.png" alt="Renjith" style="width:30% ;">
+            </div>
+            <div class="info-content">
+              <h2> Renjith PR</h2>
+              <br>
+              <p> Social Entrepreneur</p>
+              <br>
+              <p>Yoga Trainer ( 14 Years Experience ) </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="join-section">
+          <h2>  Yoga for Health & Wellness </h2>
+          <button  class="join-btn" onclick="goToForm()">Join Us</button>
+        </div>
+
+      </div>
+
+<!-- TOASTIFY -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+<script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+     
+      <script>
+        function goToForm(){
+            document
+            .getElementById("trainer1")
+            .scrollIntoView({
+            behavior:"smooth"
+            });
+        }
+
+
+      function showToast(message, type="success"){
+        Toastify({
+          text: message,
+          duration: 3000,
+          gravity: "top",
+          position: "right",
+          close: true,
+          stopOnFocus: true,
+          style: {
+            background: type === "error"
+              ? "linear-gradient(90deg,#ff4b2b,#ff416c)"
+              : "linear-gradient(90deg,#20b56b,#129de9)"
+          }
+        }).showToast();
+      }
+
+    function showToast2(message, type="error"){
+        Toastify({
+          text: message,
+          duration: 3000,
+          gravity: "top",
+          position: "right",
+          close: true,
+          stopOnFocus: true,
+          style: {
+            background: type === "error"
+              ? "linear-gradient(90deg,#ff4b2b,#ff416c)"
+              : "linear-gradient(90deg,#20b56b,#129de9)"
+          }
+        }).showToast();
+      }
+
+      async function submitForm(){
+        
+        let name =document.getElementById("name").value;
+        let phone =document.getElementById("phone_no").value;
+
+        if(!name || !phone){
+          showToast2("Please enter all details");
+          return;
+        }
+
+        if(name.trim().length < 3){
+          showToast2("Please enter a valid name");
+          return;
+        }
+
+        if(!/^[6-9][0-9]{9}$/.test(phone)){
+          showToast2("Please enter valid WhatsApp number");
+          return;
+        }
+
+        let data={
+            name:name.trim(),
+            phone_no:phone
+          };
+        try{
+            let response = await fetch("https://ht-admin-api-stg.bienapp.in/api/home/promotion/add-user",
+            {
+                method:"POST",
+                headers:{ "Content-Type":"application/json"},
+                body:JSON.stringify(data)
+            });
+            if(response.status===200){
+                showToast("Successfully Joined Yoga Challenge!");
+                document.getElementById("name").value="";
+                document.getElementById("phone_no").value="";
+            }else if(response.status===201){
+                showToast2("This number is already registered in the Yoga challenge.");
+            } else{
+                showToast2("Something went wrong. Try again");
+            }
+        } catch(error){
+          showToast2("API Error. Please try later");
+        }
+      }
+      </script>
+  </body>
+</html>
